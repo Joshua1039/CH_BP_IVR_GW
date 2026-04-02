@@ -1,0 +1,236 @@
+[33mcommit 86eae343a426b0604139dfb883c72bbb111ac1f0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Tue Jul 8 13:21:52 2025 +1000
+
+    update stockPacket
+
+[33mcommit dc86c523ba3618338c544f760363e0511e7ec648[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Tue Jul 8 11:07:02 2025 +1000
+
+    update TTS MENT URL 플레이 추가
+
+[33mcommit 505c2a5728220bc3e2f9c8db42a46852852c3626[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Tue Jul 8 10:57:36 2025 +1000
+
+    멘트 URL 플레이 개발, SessionManager에서 세션 가져오는것 추가 필요
+
+[33mcommit fb225cb45bdf26158f6fafa0b9eaef9790660037[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Mon Jul 7 13:32:36 2025 +1000
+
+    근무시간 체크 에러 메시지 추가
+
+[33mcommit ab1e70913cf4b4c80354e5b78e79d74cdf77bdb5[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Mon Jul 7 13:26:13 2025 +1000
+
+    근무시간 체크 로직 수정
+
+[33mcommit 2c34af9bae4a06956c36517980a642b20916bb4b[m
+Author: jjyeon <jjyeon@polyglotsoftology.com>
+Date:   Fri Jul 4 15:11:21 2025 +0900
+
+    LOG GREP(WIP)
+
+[33mcommit 5f0ed6b34b10b05ece882dfe3fa39ca284276fda[m
+Author: jjyeon <jjyeon@polyglotsoftology.com>
+Date:   Tue Jul 1 17:39:36 2025 +0900
+
+    StartupApplicationListener
+
+[33mcommit fe5e09e0a8fc3b4c81da6e13e11f16da7cd75be9[m
+Author: jjyeon <jjyeon@polyglotsoftology.com>
+Date:   Tue Jul 1 14:57:17 2025 +0900
+
+    1f char omit
+
+[33mcommit c9abb650cae3800b15a79b69f3eb4934f13f65f7[m
+Author: jjyeon <jjyeon@polyglotsoftology.com>
+Date:   Mon Jun 30 13:34:35 2025 +0900
+
+    Stock Packet Modified
+
+[33mcommit 82499805b60c108b5d1108a0b126d239da6077c6[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 25 15:56:25 2025 +1000
+
+    update asis conf ini파일
+
+[33mcommit f72831e47ca49627ec2fbb748f00edc92c732917[m
+Author: jjyeon <jjyeon@polyglotsoftology.com>
+Date:   Wed Jun 25 13:59:25 2025 +0900
+
+    bug fix in StockPacket
+
+[33mcommit efc0aa55427bf2d3a77b3cf11aa1bc60dc33b0f8[m
+Author: jjyeon <jjyeon@polyglotsoftology.com>
+Date:   Wed Jun 25 13:25:11 2025 +0900
+
+    but fix in StockPacket
+
+[33mcommit d18dc08f59433bdfaae578692dfb1a50c417658d[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Mon Jun 23 10:14:20 2025 +1000
+
+    DTO IVRSession 부모 설정
+
+[33mcommit fbb28c08ead35652a216a4dc6dacb1581608b9e4[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Fri Jun 20 16:28:04 2025 +0900
+
+    SIGANHWE SISE
+
+[33mcommit d134bfb53ec80a63222b7a0128a69ab3163df1ac[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Fri Jun 20 15:36:55 2025 +0900
+
+    SESSION MGR LOG MODIFIED
+
+[33mcommit 21686bf927a02c23f6cb774fcf3c5e8c4982a0db[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Fri Jun 20 14:53:09 2025 +0900
+
+    SISE UPDATE
+
+[33mcommit e851965114c713fe6e8b49b4d5f936e22ebcef2d[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 18 15:48:00 2025 +0900
+
+    CONVERTED JSON UPDATE
+
+[33mcommit 7289cd34b3b94861286ae8dbf6e128dda0a1babc[m
+Merge: d5e14c7 663a0a5
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Tue Jun 17 10:15:39 2025 +0900
+
+    tts update
+
+[33mcommit d5e14c742388f363e7e4df7fccb391b8227d5594[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Tue Jun 17 10:05:35 2025 +0900
+
+    tts 업데이트
+
+[33mcommit b6d09cbe7d607d507460f3e6a62be1d1b841f86d[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Mon Jun 16 15:48:22 2025 +0900
+
+    TTS & IVRSession
+
+[33mcommit 4ff48b99241e0c1f8a579d41d636436e502cb7e6[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Fri Jun 13 17:07:28 2025 +0900
+
+    TTS modified
+
+[33mcommit 4d725e76a67739a8074aa7ace5b297f301a621d2[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Fri Jun 13 17:00:51 2025 +0900
+
+    LogService modified.
+
+[33mcommit 4be3e878bac771b2b7f6a4c7149b3c2979a3b056[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Fri Jun 13 16:42:43 2025 +0900
+
+    TTS
+
+[33mcommit 6b4e8ac5406f3196f30d4072987a9315247e0ef6[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Fri Jun 13 15:49:11 2025 +0900
+
+    SISE Controller modified.
+
+[33mcommit 91bf8f5db37481fb8f1e5bc89a294bcd328f682d[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Fri Jun 13 15:47:30 2025 +0900
+
+    complete SISE MCI
+
+[33mcommit 663a0a589e75e3eb8c6bee01f8de18fe8d778d73[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Fri Jun 13 15:31:31 2025 +0900
+
+    pom.xml 에 aria, tts 라이브러리 추가 (m2 디렉토리에 세팅필요)
+
+[33mcommit ed78ce836c276905e6f01a08fc3ed7557dc8ca4e[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 11 14:15:03 2025 +0900
+
+    update
+
+[33mcommit 8071b6fa7ef81acbb24b27b511a07752465042f6[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 11 12:08:42 2025 +0900
+
+    update
+
+[33mcommit bbd7750034ecec9205a7cd55545ca9227536fb35[m
+Merge: c53beea e4c19f4
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 11 09:23:41 2025 +0900
+
+    Merge branch 'main' of http://172.27.4.84:3000/gitadmin/new_gateway
+
+[33mcommit c53beead4d6beb8f3070895e955466de6c7d2147[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 11 09:23:36 2025 +0900
+
+    test
+
+[33mcommit e4c19f4cba9e38007e3d3496bb9f7d3bc231432f[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Thu Jun 5 19:43:38 2025 +0900
+
+    MULTI ROW PACKET
+
+[33mcommit 04cb3751c6f333750a9ea5d5821f3252178f6297[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Thu Jun 5 13:59:42 2025 +0900
+
+    MCI
+
+[33mcommit 0471492d90c38fa8a5d7ef29d1ac22cd7b4f664a[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Thu Jun 5 10:51:37 2025 +0900
+
+    MCI
+
+[33mcommit 2cb80423218fc82d73f723537ee12487680c8179[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 4 16:24:58 2025 +0900
+
+    로그 작성 시 날짜 시간 추가
+
+[33mcommit 2fd7a7e866d3c6f68f15db0fd3e0c2e8413f770b[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 4 16:17:46 2025 +0900
+
+    로그 일1개로 변경 MDC 주석처리
+
+[33mcommit c1b8f94ff6b155fe742acf6089a31f66f8f558a2[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 4 16:15:52 2025 +0900
+
+    로그 방식 변경
+    일일 1파일 50M
+
+[33mcommit 0a328e9cff051e1704fc6b9994fa6fa217868099[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 4 16:48:47 2025 +0900
+
+    apply nextKey
+
+[33mcommit a9e59bde37a99c0c112e3c253344b7e1427a3528[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 4 16:34:28 2025 +0900
+
+    apply nextKey
+
+[33mcommit b96725700eda2504c0c8eae0c65062065bdb1ea3[m
+Author: gitadmin <jspark@ecstel.co.kr>
+Date:   Wed Jun 4 16:11:57 2025 +0900
+
+    first commit

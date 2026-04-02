@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MENTLIST>
+        <MENT CODE="test_01"><![CDATA[테스트 멘트 입니다.]]></MENT>
+        <MENT CODE="test"><![CDATA[일반주문입니다. ARS에서는 무슨 어쩌고]]></MENT>
+        <MENT CODE="SCN5/A100123"><![CDATA[신영증권에서 타사계좌로 이체출금입니다.]]></MENT>
+
+</MENTLIST>

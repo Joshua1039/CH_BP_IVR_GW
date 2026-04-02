@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+	<!-- 로그 경로 설정 (application.properties에서 받아오기) -->
+	<property name="LOG_PATH" value="${LOG_PATH:-logs}" />
+
+	<!-- 콘솔에도 찍기.. 안찍을 꺼면 아래 주석 처리 -->
+	<appender name="consoleAppender"
+		class="ch.qos.logback.core.ConsoleAppender">
+		<encoder>
+			<pattern>%d{yyyy-MM-dd HH:mm:ss} [%level] [%thread] %msg%n</pattern>
+		</encoder>
+	</appender>
+
+	<!-- 비동기 처리 추가 많은 파일이 발생할 경우 필요할꺼 같음 -->
+	<appender name="siftingAppender"
+		class="ch.qos.logback.classic.sift.SiftingAppender">
+		<discriminator>
+			<key>logFileName</key>
+			<defaultValue>MAIN_SERVER</defaultValue>
+		</discriminator>
+
+		<sift>
+			<appender name="FILE-${logFileName}"
+				class="ch.qos.logback.core.rolling.RollingFileAppender">
+				<fileNamePattern>${LOG_PATH}/%d{yyyyMMdd}/%d{HH}/${logFileName}.log</fileNamePattern>
+				<rollingPolicy
+					class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+					<fileNamePattern>${LOG_PATH}/%d{yyyyMMdd}/%d{HH}/${logFileName}.log.zip
+					</fileNamePattern>
+					<maxHistory>7</maxHistory>
+				</rollingPolicy>
+
+				<encoder>
+					<pattern>%d{yyyy-MM-dd HH:mm:ss} [%level] %msg%n</pattern>
+				</encoder>
+			</appender>
+		</sift>
+	</appender>
+
+	<!-- 비동기 고민중인게... queueSize가 너무 작으면 로그가 밀려서 버려질 가능성이 있음. discardingThreshold=0을 
+		설정하면 큐가 가득 차도 로그를 버리지 않음 → 하지만 성능이 떨어질 수도 있음.느려짐? -->
+	
+	<appender name="asyncSiftingAppender"
+		class="ch.qos.logback.classic.AsyncAppender">
+		<appender-ref ref="siftingAppender" />
+		<queueSize>8192</queueSize>  					<!--  큐의 사이즈 -->
+		<discardingThreshold>0</discardingThreshold>  	<!--  로그 버리지 않고 유지 0 	 -->
+	</appender>
+
+	<!-- 로그 레벨 설정 -->
+	<root level="info">
+	
+		<appender-ref ref="consoleAppender" />
+		<appender-ref ref="siftingAppender" />
+		
+		<!-- 
+		<appender-ref ref="asyncSiftingAppender" />
+		 -->
+	</root>
+
+</configuration>

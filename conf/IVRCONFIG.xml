@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IVRCONFIG>
+        <IVR>
+                <IVRSERVER IP="localhost">
+                        <NAME>SYIVRREAL</NAME>
+                        <NUM>1000</NUM>
+                        <SITE>SY</SITE>
+                </IVRSERVER>
+                <IVRSERVER IP="127.0.0.1">
+                        <NAME>SYIVRREAL</NAME>
+                        <NUM>1000</NUM>
+                        <SITE>SY</SITE>
+                </IVRSERVER>
+                <IVRSERVER IP="172.25.7.62">
+                        <NAME>SYIVRREAL</NAME>
+                        <NUM>1000</NUM>
+                        <SITE>SY</SITE>
+                </IVRSERVER>
+        </IVR>
+
+        <LOG>
+                <PATH>/home/syadmjm/gatewayServer/logs/IVR</PATH>
+                <TARGET>FILE</TARGET>
+                <LEVEL>DEBUG</LEVEL>
+        </LOG>
+
+        <TTS BRAND="VOICEWARE">
+                <SERVER>
+                        <IP>172.25.7.64</IP>
+                        <PORT>7000</PORT>
+                        <NAME>TTS1</NAME>
+                </SERVER>
+
+                <SERVER>
+                        <IP>172.27.7.64</IP>
+                        <PORT>7000</PORT>
+                        <NAME>TTS2</NAME>
+                </SERVER>
+
+                <PATH>/home/syadmjm/gatewayServer/wav/tts</PATH>
+                <CONNTIMEOUT>1000</CONNTIMEOUT>
+                <READTIMEOUT>3000</READTIMEOUT>
+                <FORMAT TYPE="MUWAV">13</FORMAT>
+                <SPEED>
+                        <NORMAL>90</NORMAL>
+                        <FAST>120</FAST>
+                        <SLOW>75</SLOW>
+                </SPEED>
+                <VOLUME>100</VOLUME>
+                <VOICEDB>10</VOICEDB>
+                <PITCH>100</PITCH>
+        </TTS>
+
+<!-- 개발입니다. -->
+        <MCI_SERVER>
+                <IP>172.27.4.78</IP>
+                <PORT>5090</PORT>
+                <CONNTIMEOUT>5000</CONNTIMEOUT>
+                <READTIMEOUT>60000</READTIMEOUT>
+                <STOCK_MARKET>J</STOCK_MARKET>
+        </MCI_SERVER>
+
+        <MCI_SERVER>
+                <IP>172.27.4.78</IP>
+                <PORT>5090</PORT>
+                <CONNTIMEOUT>5000</CONNTIMEOUT>
+                <READTIMEOUT>60000</READTIMEOUT>
+                <STOCK_MARKET>J</STOCK_MARKET>
+        </MCI_SERVER>
+        
+		<NODEJS_SERVER>
+				<SCHEME>http://</SCHEME>
+                <IP>172.26.14.131</IP>
+                <PORT>7795</PORT>
+                <CONNTIMEOUT>5000</CONNTIMEOUT>
+                <READTIMEOUT>60000</READTIMEOUT>
+                <PATH>/query</PATH>
+        </NODEJS_SERVER>
+
+        <NODEJS_SERVER>
+                <SCHEME>http://</SCHEME>
+                <IP>172.26.14.131</IP>
+                <PORT>7795</PORT>
+                <CONNTIMEOUT>5000</CONNTIMEOUT>
+                <READTIMEOUT>60000</READTIMEOUT>
+                <PATH>/query</PATH>
+        </NODEJS_SERVER>
+		
+<!-- 실제 운영입니다. 주의하세요 !!!
+		<MCI_SERVER>
+                <IP>172.25.1.11</IP>
+                <PORT>5090</PORT>
+                <CONNTIMEOUT>5000</CONNTIMEOUT>
+                <READTIMEOUT>60000</READTIMEOUT>
+                <STOCK_MARKET>J</STOCK_MARKET>
+        </MCI_SERVER>
+
+		<MCI_SERVER>
+                <IP>172.25.1.12</IP>
+                <PORT>5090</PORT>
+                <CONNTIMEOUT>5000</CONNTIMEOUT>
+                <READTIMEOUT>60000</READTIMEOUT>
+                <STOCK_MARKET>J</STOCK_MARKET>
+        </MCI_SERVER>
+        
+        <NODEJS_SERVER>
+                <SCHEME>http://</SCHEME>
+                <IP>172.26.12.131</IP>
+                <PORT>7795</PORT>
+                <CONNTIMEOUT>5000</CONNTIMEOUT>
+                <READTIMEOUT>60000</READTIMEOUT>
+                <PATH>/query</PATH>
+        </NODEJS_SERVER>
+        
+        <NODEJS_SERVER>
+                <SCHEME>http://</SCHEME>
+                <IP>172.26.12.132</IP>
+                <PORT>7795</PORT>
+                <CONNTIMEOUT>5000</CONNTIMEOUT>
+                <READTIMEOUT>60000</READTIMEOUT>
+                <PATH>/query</PATH>
+        </NODEJS_SERVER>
+-->
+
+		<ERS>
+				<URL type="EVT">http://172.25.7.66:8900/dc/api/v1/ivrevt</URL>
+				<URL type="CALL">http://172.25.7.66:8900/dc/api/v1/ivrcall</URL>
+				<URL type="SVC">http://172.25.7.66:8900/dc/api/v1/ivrsvc</URL>
+				<PATH>/home/syadmjm/gatewayServer/logs/ERS/</PATH>
+				<CONNTIMEOUT>1000</CONNTIMEOUT>
+ 				<READTIMEOUT>2000</READTIMEOUT>
+		</ERS>
+
+        <DBCP NAME="ERS">
+                <DRIVER>org.mariadb.jdbc.Driver</DRIVER>
+                <URL>jdbc:mariadb://192.168.217.30:3306/ESP_CC</URL>
+                <IP>172.25.7.66</IP>
+                <PORT>3306</PORT>
+                <USER_NAME>ESP_CC</USER_NAME>
+                <PASSWORD>Ecstel1!</PASSWORD>
+                <MAX_ACTIVE>10</MAX_ACTIVE>
+                <MAX_IDLE>1</MAX_IDLE>
+                <MAX_WAIT>1000</MAX_WAIT>
+                <MAX_TIMEOUT>3000</MAX_TIMEOUT>
+                <VALIDATION_QUERY>SELECT 1</VALIDATION_QUERY>
+        </DBCP>
+        
+        <DBCP NAME="APPDB">
+                <DRIVER>org.mariadb.jdbc.Driver</DRIVER>
+                <URL>jdbc:mariadb://192.168.217.27:3306/eca?serverTimezone=UTC</URL>
+                <IP>192.168.217.27</IP>
+                <PORT>3306</PORT>
+                <USER_NAME>IVRUser</USER_NAME>
+                <PASSWORD>Ecstel3415!</PASSWORD>
+                <MAX_ACTIVE>10</MAX_ACTIVE>
+                <MAX_IDLE>1</MAX_IDLE>
+                <MAX_WAIT>1000</MAX_WAIT>
+                <MAX_TIMEOUT>3000</MAX_TIMEOUT>
+                <VALIDATION_QUERY>SELECT 1</VALIDATION_QUERY>
+        </DBCP>
+
+
+        <DB_XML NAME="MENTLIST.xml" INTERVAL_SECOND="86400" LOGCONTENTS="false" FILE_INTERVAL_SECOND="86400" FILEDIR="/home/syadmjm/gatewayServer/conf">
+                <DBCP>ERS</DBCP>
+                <QUERY><![CDATA[
+                        select FILE_NM, CONTENTS
+                        from esp_cc.u_ivr_ment
+                        order by FILE_NM asc
+                ]]></QUERY>
+                <XML_SCHEMA>
+                        <ELEMENT NAME="MENTLIST">
+                                <ELEMENT NAME="MENT" UNIQUE="true" COLUMN="CONTENTS" CDATA="true">
+                                        <ATTRIBUTE NAME="CODE" COLUMN="FILE_NM"/>
+                                </ELEMENT>
+                        </ELEMENT>
+                </XML_SCHEMA>
+        </DB_XML>
+
+        <DB_XML NAME="PROPERTIES.xml" INTERVAL_SECOND="86400" LOGCONTENTS="false" FILE_INTERVAL_SECOND="86400" FILEDIR="/home/syadmjm/gatewayServer/conf">
+                <DBCP>ERS</DBCP>
+                <QUERY><![CDATA[
+                        select DNIS.DNIS as CODE,
+                                SE.SETTING_KEY as `KEY`,
+                                SE.SETTING_VALUE as VALUE ,
+                                SE.DESCRIPTION as DESCRIPTION
+                        from
+                                esp_cc.u_ivr_dnis_setting SE
+                        join esp_cc.u_ivr_dnis DNIS on
+                                SE.DNIS_ID = DNIS.ID
+                ]]></QUERY>
+                <XML_SCHEMA>
+                        <ELEMENT NAME="IVR_PROPERTIES">
+                                <ELEMENT NAME="PROPERTIES" UNIQUE="true">
+                                        <ATTRIBUTE NAME="BASECODE" COLUMN="CODE"/>
+                                        <ELEMENT NAME="PROPERTY">
+                                                <ATTRIBUTE NAME="KEY" COLUMN="KEY"/>
+                                                <ATTRIBUTE NAME="VALUE" COLUMN="VALUE"/>
+                                        </ELEMENT>
+                                </ELEMENT>
+                        </ELEMENT>
+                </XML_SCHEMA>
+        </DB_XML>
+
+        <DB_XML NAME="NOTICE.xml" INTERVAL_SECOND="86400" LOGCONTENTS="false" FILE_INTERVAL_SECOND="86401" FILEDIR="/home/syadmjm/gatewayServer/conf">
+                <DBCP>ERS</DBCP>
+                <QUERY><![CDATA[
+                        select DNIS.DNIS as DNIS,
+                                uin.CONTENTS as NOTICEDATA,
+                                concat(uin.START_DT, uin.START_TIME) as START_TIME,
+                                concat(uin.END_DT, uin.END_TIME) as END_TIME,
+                                uin.END_TYPE_FL as NOTICEACTION,
+                                uin.VIEW_FL, uin.CONTENTS
+                        from
+                                esp_cc.u_ivr_notice uin
+                        join
+                                esp_cc.u_ivr_dnis DNIS on
+                                uin.ID = DNIS.NOTICE_ID
+                ]]></QUERY>
+                <XML_SCHEMA>
+                        <ELEMENT NAME="IVR_NOTICE">
+                                <ELEMENT NAME="NOTICE" UNIQUE="true">
+                                        <ATTRIBUTE NAME="DNIS" COLUMN="DNIS"/>
+                                        <ATTRIBUTE NAME="START_TIME" COLUMN="START_TIME"/>
+                                        <ATTRIBUTE NAME="END_TIME" COLUMN="END_TIME"/>
+                                        <ATTRIBUTE NAME="NOTICEACTION" COLUMN="NOTICEACTION"/>
+                                        <ATTRIBUTE NAME="NOTICEDATA" COLUMN="NOTICEDATA"/>
+                                        <ATTRIBUTE NAME="VIEW_FL" COLUMN="VIEW_FL"/>
+                                        <ATTRIBUTE NAME="CONTENTS" COLUMN="CONTENTS"/>
+                                </ELEMENT>
+                        </ELEMENT>
+                </XML_SCHEMA>
+        </DB_XML>
+        
+        <DB_XML NAME="WORKTIMES.xml" INTERVAL_SECOND="86400" LOGCONTENTS="false" FILE_INTERVAL_SECOND="86400" FILEDIR="/home/syadmjm/gatewayServer/conf">
+                <DBCP>ERS</DBCP>
+                <QUERY><![CDATA[
+                        select DNIS.DNIS as DNIS,
+                                SCHB.DAY_CD as DATETYPE,
+                                concat(concat(concat(concat(WORK_START, ':'), WORK_END), '|'), concat(concat( ifnull(BREAK_START,'0000') , ':'), ifnull(BREAK_END,'0000'))) as WORKTIME
+                        from
+                                esp_cc.u_ivr_dnis DNIS
+                        left join esp_cc.u_schedule SCH on
+                                DNIS.SCHEDULE_ID = SCH.ID
+                        join esp_cc.u_schedule_basic SCHB on
+                                SCH.ID = SCHB.SCHEDULE_ID
+                        order by
+                                DNIS.DNIS,
+                                SCHB.DAY_CD
+                ]]></QUERY>
+                <XML_SCHEMA>
+                        <ELEMENT NAME="IVR_WORKTIMES">
+                                <ELEMENT NAME="WORKTIMES" UNIQUE="true">
+                                        <ATTRIBUTE NAME="DNIS" COLUMN="DNIS"/>
+                                        <ELEMENT NAME="WORKTIME">
+                                                <ATTRIBUTE NAME="DATETYPE" COLUMN="DATETYPE"/>
+                                                <ATTRIBUTE NAME="WORKTIME" COLUMN="WORKTIME"/>
+                                        </ELEMENT>
+                                </ELEMENT>
+                        </ELEMENT>
+                </XML_SCHEMA>
+        </DB_XML>
+
+        <DB_XML NAME="HOLIDAYS.xml" INTERVAL_SECOND="3600" LOGCONTENTS="false" FILE_INTERVAL_SECOND="86400" FILEDIR="/home/syadmjm/gatewayServer/conf">
+                <DBCP>ERS</DBCP>
+                <QUERY><![CDATA[
+                        select DNIS.DNIS as DNIS,
+                                SCHB.HOLIDAY_NM as DESCRIPTION,
+                        case
+                                when SCHB.HOLIDAY_TYPE = 'FIXED' then 0
+                                when SCHB.HOLIDAY_TYPE = 'FLOATING' then 1
+                        end as HOLIGUBUN,
+                                SCHB.HOLIDAY_DT as DATETIME
+                        from
+                                esp_cc.u_ivr_dnis DNIS
+                                left join esp_cc.u_schedule SCH on
+                                DNIS.SCHEDULE_ID = SCH.ID
+                                join esp_cc.u_schedule_holiday SCHB on
+                                SCH.ID = SCHB.SCHEDULE_ID
+                        order by
+                                DNIS.DNIS,
+                                SCHB.HOLIDAY_DT
+                ]]></QUERY>
+                <XML_SCHEMA>
+                        <ELEMENT NAME="IVR_HOLIDAYS">
+                                <ELEMENT NAME="HOLIDAYS" UNIQUE="true">
+                                        <ATTRIBUTE NAME="DNIS" COLUMN="DNIS"/>
+                                        <ELEMENT NAME="HOLIDAY">
+                                                <ATTRIBUTE NAME="DATE" COLUMN="DATETIME"/>
+                                                <ATTRIBUTE NAME="HOLIGUBUN" COLUMN="HOLIGUBUN"/>
+                                                <ATTRIBUTE NAME="DESCRIPTION" COLUMN="DESCRIPTION"/>
+                                        </ELEMENT>
+                                </ELEMENT>
+                        </ELEMENT>
+                </XML_SCHEMA>
+        </DB_XML>
+
+        <DB_XML NAME="SUBSCRIPTION.xml" INTERVAL_SECOND="3600" LOGCONTENTS="false" FILE_INTERVAL_SECOND="86400" FILEDIR="/home/syadmjm/gatewayServer/conf">
+                <DBCP>ERS</DBCP>
+                <QUERY><![CDATA[
+                        SELECT
+                                DNIS,
+                                SUBSCRIPTION_CD,
+                                START_DT,
+                                START_TIME,
+                                END_DT,
+                                END_TIME
+                        FROM
+                                ESP_CC.U_IVR_SUBSCRIPTION
+                        WHERE
+                                VIEW_FL = 'Y';
+                ]]></QUERY>
+                <XML_SCHEMA>
+                        <ELEMENT NAME="IVR_SUBSCRIPTIONS">
+                                <ELEMENT NAME="SUBSCRIPTIONS" UNIQUE="true">
+                                        <ATTRIBUTE NAME="DNIS" COLUMN="DNIS"/>
+                                        <ELEMENT NAME="SUBSCRIPTION">
+                                                <ATTRIBUTE NAME="SUBSCRIPTION_CD" COLUMN="SUBSCRIPTION_CD"/>
+                                                <ATTRIBUTE NAME="START_DATE" COLUMN="START_DT"/>
+                                                <ATTRIBUTE NAME="START_TIME" COLUMN="START_TIME"/>
+                                                <ATTRIBUTE NAME="END_DATE" COLUMN="END_DT"/>
+                                                <ATTRIBUTE NAME="END_TIME" COLUMN="END_TIME"/>
+                                        </ELEMENT>
+                                </ELEMENT>
+                        </ELEMENT>
+                </XML_SCHEMA>
+        </DB_XML>
+
+        <DB_XML NAME="BLACKLIST.xml" INTERVAL_SECOND="3600" LOGCONTENTS="false" FILE_INTERVAL_SECOND="86400" FILEDIR="/home/syadmjm/gatewayServer/conf">
+                <DBCP>ERS</DBCP>
+                <QUERY><![CDATA[
+                        SELECT
+                                GRADE,
+                                ANI
+                        FROM
+                                ESP_CC.U_IVR_BLACKLIST
+                        WHERE
+                                VIEW_FL = 'Y';
+                ]]></QUERY>
+                <XML_SCHEMA>
+                        <ELEMENT NAME="IVR_BLACKLIST">
+                                <ELEMENT NAME="BLACKLIST" UNIQUE="true">
+                                        <ATTRIBUTE NAME="ANI" COLUMN="ANI"/>
+                                        <ATTRIBUTE NAME="GRADE" COLUMN="GRADE"/>
+                                </ELEMENT>
+                        </ELEMENT>
+                </XML_SCHEMA>
+        </DB_XML>
+</IVRCONFIG>
